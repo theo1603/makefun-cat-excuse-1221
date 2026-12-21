@@ -4,19 +4,23 @@
 Deterministic, Python standard library only, no network.
 
 Revision note: the first draft blamed gravity, which is the stock
-excuse every cat (and every other entry) reaches for. The final line
-keeps the cat unrepentant but gives it a colder logic: the vase was
-already wobbling, the blame was coming either way, so the cat chose
-to earn it. The concrete counter's edge and the paw set up the twist
--- serving the sentence, committing the crime.
+excuse every cat (and every other entry) reaches for. The revised
+line keeps the cat unrepentant but gives it a colder logic: the vase
+was already wobbling, the blame was coming either way, so the cat
+chose to earn it. "We both knew" makes the cat accuse the owner
+back, and "helped it down" is the cat's euphemism for the shove.
+The twist then gets its own sentence instead of trailing after a
+dash, so the punch lands on its own: if the cat is serving the
+sentence, it might as well commit the crime.
 """
 
 import os
 
 ENTRY = (
-    "Your vase was wobbling on the counter's edge and I knew I'd get "
-    "blamed when it fell, so I gave it a paw \u2014 if I'm serving the "
-    "sentence, I'm committing the crime."
+    "That vase was already wobbling on the counter's edge, and we "
+    "both knew I'd take the blame when it fell, so I helped it down "
+    "with one paw. If I'm serving the sentence, I might as well "
+    "commit the crime."
 )
 
 
